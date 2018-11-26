@@ -1,5 +1,3 @@
-## Installation
-
 The extension must be installed via `composer`. To proceed, run these commands in your terminal:
 
 ```

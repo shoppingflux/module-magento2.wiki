@@ -1,1 +1,1 @@
-Welcome to the module-magento2 wiki!
+Welcome to the Shopping Feed Magento 2 integration module wiki!
